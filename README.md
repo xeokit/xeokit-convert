@@ -239,7 +239,7 @@ files individually.
 ## Usage
 
 ````bash
-node convert2xkt.js -i model.glb -o model.xkt -l
+node convert2xkt.js -s model.glb -o model.xkt -l
 ````
 
 Some converters, such as [xeoIFC](https://xeokit.io/xeo-ifc/), are able to produce XKT files directly.
