@@ -1,5 +1,14 @@
 # xeokit-convert Changelog
 
+# [v1.3.3](https://github.com/xeokit/xeokit-convert/compare/v1.3.2...v1.3.3)
+
+### 15 Dec 2026
+
+-  Remove old IFC conversion instructions from README.md
+-  Replace cxConverter with xeoIFC in README.md
+-  Replace xeoServices with xeokit Data Engine in README.md
+-  Replace the split example with a GLB example in README.md
+
 ## [1.3.2](https://github.com/xeokit/xeokit-convert/compare/v1.3.1...v1.3.2) (2026-05-19)
 
 
